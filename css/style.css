@@ -58,6 +58,7 @@ main {
   gap: 1rem;
   flex-direction: row;
   flex-wrap: wrap;
+  justify-content: space-evenly;
 }
 
 .carte {
@@ -68,15 +69,16 @@ main {
   display: grid;
   gap: 10px;
   grid-template-rows:5fr 1fr 1fr;
-  width: 400px;
+  width: 350px;
   padding: 15px;
 }
 
 main {
   color: white;
   background-color: rgba(0, 0, 0, 0.562);
-  
-
+  overflow: auto;
+  display: flex;
+  flex-direction:column;
 }
 
 header {
@@ -90,7 +92,7 @@ header {
 
 
 img{
-  width: 370px;
+  width: 320px;
   max-height: 100%;
   border-radius: 5px;
   object-fit:cover;
@@ -127,4 +129,16 @@ img{
 
 .typebuttons h2{
   margin-bottom: 20px;
+}
+
+#laBarre{
+  margin-left: 80%;
+  padding: 10px;
+  width: 300px;
+  border-radius: 20px;
+  font-size: 2rem;
+  font-weight: bold;
+  font-family: "spongebob";
+  color: white;
+  background-color: black;
 }
