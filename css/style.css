@@ -105,13 +105,14 @@ img{
   padding-top: 20px;
   text-align: center;
   border-radius:5px;
-  box-shadow: 5px 5px 0  rgb(0, 0, 85);
+  box-shadow: 5px 5px 0  rgb(0, 0, 80);
   margin-right:50px;
 }
 
-.headerButton :hover{
-  background-color: white;
-  color: black;
+.headerButton:hover {
+ color: rgba(0, 0, 148, 1);
+background-color: rgb(255, 255, 255);
+transition: 0.50s;
 }
 
 .headerTriggers{
@@ -141,4 +142,10 @@ img{
   color: white;
   border: 2px solid white;
   background-color: rgba(0, 0, 0, 0.779);
+}
+
+#laBarre:focus{
+  outline: none;
+  border: 2px solid rgba(0, 0, 148, 1);
+  background-color: rgba(0, 0, 148, 1);
 }
