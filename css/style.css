@@ -1,3 +1,8 @@
+:root{
+  --button_color:rgba(82, 82, 255, 0.639);
+
+}
+
 *{
   margin: 0;
   padding: 0;
@@ -148,4 +153,20 @@ transition: 0.50s;
   outline: none;
   border: 2px solid rgba(0, 0, 148, 1);
   background-color: rgba(0, 0, 148, 1);
+}
+
+#button_1{
+  background-color: var(--button_color);
+}
+
+#button_2{
+  background-color: var(--button_color);
+}
+
+#button_3{
+  background-color: var(--button_color);
+}
+
+#button_4{
+  background-color: var(--button_color);
 }
